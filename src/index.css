@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #e0e7ff;
+  --color-brand-400: #5e17eb;
+  --color-brand-500: #0aa288;
+  --color-brand-700: #4e2fd2;
+  --color-brand-900: #0000ee;
+
+  /* Surfaces */
+  --color-surface-page: #f0f4f7;
+  --color-surface-card: #e6ebf0;
+  --color-surface-muted: #cccccc;
+  --color-surface-elevated: #edf4ff;
+
+  /* Text */
+  --color-foreground: #0b0d10;
+  --color-foreground-secondary: #6f7882;
+  --color-foreground-muted: #575757;
+  --color-foreground-title: #1f1f1f;
+  --color-foreground-subtle: #9ca3af;
+  --color-foreground-step: #484848;
+
+  /* Borders */
+  --color-line: #e2e8f0;
+  --color-line-subtle: #f1f5f9;
+
+  /* Status */
+  --color-success-50: #ecfdf5;
+  --color-success-100: #d1fae5;
+  --color-success-500: #10b981;
+  --color-success-600: #059669;
+  --color-success-800: #065f46;
+  --color-danger-500: #d8392b;
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-card-selected:
+    0 4px 6px -1px rgba(46, 49, 146, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-cta: 0 4px 6px -1px rgba(94, 23, 235, 0.25);
+
+  /* Ring */
+  --color-ring-selected: rgba(46, 49, 146, 0.1);
+}
+
+:root {
+  --wyze-brand: var(--color-brand-700);
+  --wyze-cta: var(--color-brand-400);
+  --wyze-page-bg: var(--color-surface-page);
+  --wyze-sidebar-bg: color-mix(in srgb, var(--color-brand-50) 40%, transparent);
+}
+
+body {
+  font:
+    18px "Gilroy",
+    sans-serif;
+}

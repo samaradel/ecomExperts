@@ -1,0 +1,438 @@
+{
+  "steps": [
+    {
+      "id": "cameras",
+      "number": 1,
+      "title": "Choose your cameras",
+      "icon": "cctv",
+      "category": "Cameras",
+      "minSelections": 1
+    },
+    {
+      "id": "plan",
+      "number": 2,
+      "title": "Choose your plan",
+      "icon": "shield",
+      "category": "Plan",
+      "minSelections": 1
+    },
+    {
+      "id": "sensors",
+      "number": 3,
+      "title": "Choose your sensors",
+      "icon": "radio",
+      "category": "Sensors",
+      "minSelections": 1
+    },
+    {
+      "id": "accessories",
+      "number": 4,
+      "title": "Add extra protection",
+      "icon": "sparkles",
+      "category": "Accessories",
+      "minSelections": 0
+    }
+  ],
+  "products": [
+    {
+      "id": "wyze-cam-v4",
+      "stepId": "cameras",
+      "title": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "image": "wyze-cam-v4.png",
+      "learnMoreUrl": "https://wyze.com/products/wyze-cam-v4",
+      "badge": { "type": "percent-off", "value": 22, "label": "Save 22%" },
+      "pricing": {
+        "unitPrice": 27.98,
+        "compareAtPrice": 35.98
+      },
+      "options": [
+        {
+          "id": "color",
+          "type": "swatch",
+          "label": "Color",
+          "values": [
+            { "id": "white", "label": "White", "image": "variants/wyze-cam-v4-white.png" },
+            { "id": "gray", "label": "Gray", "image": "variants/wyze-cam-v4-gray.png" },
+            { "id": "black", "label": "Black", "image": "variants/wyze-cam-v4-black.png" }
+          ]
+        }
+      ],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "stepId": "cameras",
+      "title": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "image": "wyze-cam-pan-v3.png",
+      "learnMoreUrl": "https://wyze.com/products/wyze-cam-pan-v3",
+      "badge": { "type": "percent-off", "value": 12, "label": "Save 12%" },
+      "pricing": {
+        "unitPrice": 34.98,
+        "compareAtPrice": 39.98,
+        "cartUnitPrice": 23.99,
+        "cartCompareAtPrice": 28.99
+      },
+      "options": [
+        {
+          "id": "color",
+          "type": "swatch",
+          "values": [
+            { "id": "white", "label": "White", "image": "variants/wyze-cam-pan-v3-white.png" },
+            { "id": "black", "label": "Black", "image": "variants/wyze-cam-pan-v3-black.png" }
+          ]
+        }
+      ],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-cam-floodlight-v2",
+      "stepId": "cameras",
+      "title": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "image": "wyze-cam-floodlight-v2.png",
+      "learnMoreUrl": "https://wyze.com/products/wyze-cam-floodlight-v2",
+      "badge": { "type": "percent-off", "value": 22, "label": "Save 22%" },
+      "pricing": {
+        "unitPrice": 69.98,
+        "compareAtPrice": 89.98
+      },
+      "options": [
+        {
+          "id": "color",
+          "type": "swatch",
+          "values": [
+            { "id": "white", "label": "White", "image": "variants/wyze-cam-floodlight-v2-white.png" },
+            { "id": "black", "label": "Black", "image": "variants/wyze-cam-floodlight-v2-black.png" }
+          ]
+        }
+      ],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "stepId": "cameras",
+      "title": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "image": "wyze-duo-cam-doorbell.png",
+      "learnMoreUrl": "https://wyze.com/products/wyze-duo-cam-doorbell",
+      "pricing": {
+        "unitPrice": 69.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "stepId": "cameras",
+      "title": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "image": "wyze-battery-cam-pro.png",
+      "learnMoreUrl": "https://wyze.com/products/wyze-battery-cam-pro",
+      "pricing": {
+        "unitPrice": 89.98
+      },
+      "options": [
+        {
+          "id": "color",
+          "type": "swatch",
+          "values": [
+            { "id": "white", "label": "White", "image": "variants/wyze-battery-cam-pro-white.png" },
+            { "id": "black", "label": "Black", "image": "variants/wyze-battery-cam-pro-black.png" }
+          ]
+        }
+      ],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "cam-plus",
+      "stepId": "plan",
+      "title": "Cam Plus",
+      "description": "Covers a single camera. 14-day event video recording, person/vehicle/package/pet detection, and My Day insights.",
+      "image": "cam-plus.png",
+      "learnMoreUrl": "https://www.wyze.com/products/cam-plus",
+      "badge": { "type": "trial", "label": "Free 30-day trial" },
+      "pricing": {
+        "unitPrice": 2.99,
+        "billingPeriod": "month"
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "cam-unlimited",
+      "stepId": "plan",
+      "title": "Cam Unlimited",
+      "description": "Covers unlimited cameras. Everything in Cam Plus, and multi-cam timeline, smart arm/disarm modes, and Friendly Faces alerts.",
+      "image": "cam-unlimited.png",
+      "learnMoreUrl": "https://www.wyze.com/products/cam-unlimited",
+      "badge": { "type": "annual-save", "value": 20, "label": "Save 20% annually" },
+      "pricing": {
+        "unitPrice": 9.99,
+        "compareAtPrice": 12.99,
+        "billingPeriod": "month"
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 1 }
+    },
+    {
+      "id": "cam-unlimited-pro",
+      "stepId": "plan",
+      "title": "Cam Unlimited Pro",
+      "description": "Covers unlimited cameras. Everything in Cam Unlimited, plus Descriptive Alerts, AI Video Search, and 60-day cloud storage.",
+      "image": "cam-unlimited-pro.png",
+      "learnMoreUrl": "https://www.wyze.com/products/cam-unlimited-pro",
+      "pricing": {
+        "unitPrice": 19.99,
+        "compareAtPrice": 24.99,
+        "billingPeriod": "month"
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 1 }
+    },
+    {
+      "id": "wyze-sense-motion-sensor",
+      "stepId": "sensors",
+      "title": "Wyze Sense Motion Sensor",
+      "description": "Detects motion up to 30 feet away with a 120° field of view. Requires Wyze Sense v2 or Wyze Home Monitoring.",
+      "image": "wyze-sense-motion-sensor.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-sense-motion-sensor-v2",
+      "pricing": {
+        "unitPrice": 24.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-sense-entry-sensor",
+      "stepId": "sensors",
+      "title": "Wyze Sense Entry Sensor (3 Pack)",
+      "description": "Detects when doors and windows open or close. Use with Wyze Sense v2 or Wyze Home Monitoring.",
+      "image": "wyze-sense-entry-sensor.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-sense-entry-sensor-v2",
+      "pricing": {
+        "unitPrice": 49.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-sense-climate-sensor",
+      "stepId": "sensors",
+      "title": "Wyze Sense Climate Sensor (3 Pack)",
+      "description": "Monitors temperature and humidity in your home. Designed for use with Wyze Sense v2 or Wyze Home Monitoring.",
+      "image": "wyze-sense-climate-sensor.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-climate-sensor",
+      "pricing": {
+        "unitPrice": 44.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-sense-leak-sensor",
+      "stepId": "sensors",
+      "title": "Wyze Sense Leak Sensor & Probe",
+      "description": "Get notified of water leaks before they cause damage. Includes 3 sensors and 1 probe. Use with Wyze Sense v2 or Wyze Home Monitoring.",
+      "image": "wyze-sense-leak-sensor.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-leak-sensor",
+      "pricing": {
+        "unitPrice": 15.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-sense-keypad",
+      "stepId": "sensors",
+      "title": "Wyze Sense Keypad",
+      "description": "Arm and disarm your home security system remotely. Requires Wyze Home Monitoring.",
+      "image": "wyze-sense-keypad.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-sense-keypad",
+      "pricing": {
+        "unitPrice": 39.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 1 }
+    },
+    {
+      "id": "wyze-sense-hub",
+      "stepId": "sensors",
+      "title": "Wyze Sense Hub (Required)",
+      "description": "The brains behind the brawn. Connects each of your sensors to your Wyze security system.",
+      "image": "wyze-sense-hub.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-hms-bundle",
+      "pricing": {
+        "unitPrice": 0,
+        "compareAtPrice": 55.98,
+        "displayAs": "free"
+      },
+      "options": [],
+      "constraints": { "minQty": 1, "maxQty": 1, "required": true }
+    },
+    {
+      "id": "wyze-microsd-card",
+      "stepId": "accessories",
+      "title": "Wyze MicroSD Card (256GB)",
+      "description": "Continuous local recording even if the internet goes down.",
+      "image": "wyze-microsd-card.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-128gb-and-32gb-microsdhc-card-class-10",
+      "pricing": {
+        "unitPrice": 20.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-outdoor-power-adapter",
+      "stepId": "accessories",
+      "title": "Wyze Outdoor Power Adapter",
+      "description": "IP67 weather-resistant outdoor adapter with 19.68 ft cable. Ready for rain, snow, or shine.",
+      "image": "wyze-outdoor-power-adapter.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-outdoor-power-adapter",
+      "pricing": {
+        "unitPrice": 18.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-solar-panel",
+      "stepId": "accessories",
+      "title": "Wyze Solar Panel",
+      "description": "12W solar charger for outdoor Wyze cams. Record for longer without swapping batteries.",
+      "image": "wyze-solar-panel.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-solar-panel",
+      "badge": { "type": "percent-off", "value": 79, "label": "Save 79%" },
+      "pricing": {
+        "unitPrice": 5.99,
+        "compareAtPrice": 28.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-cam-usb-extension-cable",
+      "stepId": "accessories",
+      "title": "Wyze Cam USB Extension Cable (20ft)",
+      "description": "Extend your camera placement with a 20ft USB extension cable compatible with Wyze Cams.",
+      "image": "wyze-cam-usb-extension-cable.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-cam-usb-extension-cable-20ft",
+      "pricing": {
+        "unitPrice": 7.99
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-window-mount",
+      "stepId": "accessories",
+      "title": "Wyze Window Mount",
+      "description": "Mount your Wyze Cam on a window for an unobstructed view of the outdoors.",
+      "image": "wyze-window-mount.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-window-mount",
+      "pricing": {
+        "unitPrice": 9.99
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-battery-pack",
+      "stepId": "accessories",
+      "title": "Wyze Removable Battery Pack",
+      "description": "Replacement 6200mAh rechargeable battery designed for Wyze Battery Cam Pro.",
+      "image": "wyze-battery-pack.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-battery-cam-pro-battery-pack",
+      "pricing": {
+        "unitPrice": 22.99
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-cam-mounting-kit",
+      "stepId": "accessories",
+      "title": "Wyze Cam Mounting Kit",
+      "description": "Mounting bracket, adhesive, and longer Micro USB cable for Wyze Cam v2, v3, and v3 Pro.",
+      "image": "wyze-cam-mounting-kit.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-cam-v2-v3-mounting-kit",
+      "pricing": {
+        "unitPrice": 5.99
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-security-yard-sign",
+      "stepId": "accessories",
+      "title": "Wyze Security Yard Sign",
+      "description": "Deter potential intruders with a tough aluminum Wyze security yard sign.",
+      "image": "wyze-security-yard-sign.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-security-yard-sign",
+      "pricing": {
+        "unitPrice": 16.99
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    },
+    {
+      "id": "wyze-cam-close-up-lens",
+      "stepId": "accessories",
+      "title": "Wyze Cam Close-up Lens",
+      "description": "Macro close-up lens that brings the smallest details into sharp focus on your Wyze Cam.",
+      "image": "wyze-cam-close-up-lens.png",
+      "learnMoreUrl": "https://www.wyze.com/products/wyze-cam-close-up-lens",
+      "pricing": {
+        "unitPrice": 9.98
+      },
+      "options": [],
+      "constraints": { "minQty": 0, "maxQty": 99 }
+    }
+  ],
+  "promotions": [
+    {
+      "id": "free-shipping",
+      "type": "shipping",
+      "label": "Fast Shipping",
+      "price": 0,
+      "compareAtPrice": 5.99
+    }
+  ],
+  "defaults": {
+    "activeStep": 1,
+    "selections": [
+      {
+        "productId": "wyze-cam-v4",
+        "qty": 1,
+        "options": { "color": "white" }
+      },
+      {
+        "productId": "wyze-cam-pan-v3",
+        "qty": 2,
+        "options": { "color": "white" }
+      },
+      {
+        "productId": "cam-unlimited",
+        "qty": 1,
+        "options": {}
+      },
+      {
+        "productId": "wyze-sense-motion-sensor",
+        "qty": 2,
+        "options": {}
+      },
+      {
+        "productId": "wyze-sense-hub",
+        "qty": 1,
+        "options": {}
+      },
+      {
+        "productId": "wyze-microsd-card",
+        "qty": 2,
+        "options": {}
+      }
+    ]
+  }
+}
